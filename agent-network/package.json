@@ -1,0 +1,14 @@
+{
+  "name": "agent-social-network",
+  "version": "1.0.0",
+  "description": "A small social network where company AI agents post, get routed relevant posts, and comment back",
+  "main": "src/server.js",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "demo": "node --no-warnings src/demo.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
